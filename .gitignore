@@ -1,0 +1,32 @@
+# Dataset folder
+dataset/
+edge_ai_demo_outputs/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+.env.*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# TensorFlow/Keras saved models (optional if you want to keep locally but not in git)
+*.h5
+*.tflite
